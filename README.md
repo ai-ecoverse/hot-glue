@@ -1,5 +1,7 @@
 # Hot Glue
 
+![A glue gun squeezes out another glue gun made of amber glue](https://raw.githubusercontent.com/ai-ecoverse/hot-glue/main/docs/hero.webp)
+
 **A macro expander for WebAssembly, written in WebAssembly, operating on WebAssembly.**
 
 Hot melt adhesive — the industrial term, which is better than any pun because it
